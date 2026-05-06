@@ -1,0 +1,15 @@
+{
+    "manifest_version": 3,
+    "name": "Mazii Audio Click",
+    "version": "1.0",
+    "description": "Click để nghe phát âm tiếng Nhật từ Mazii",
+    "content_scripts": [
+      {
+        "matches": [
+          "https://mazii.net/*",
+          "https://www.mazii.net/*"
+        ],
+        "js": ["content.js"]
+      }
+    ]
+  }
