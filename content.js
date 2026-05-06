@@ -27,6 +27,7 @@
   const _0x3 = {}; // cache audio by text
   const _0x4 = {}; // debounce by text
   const _0x5 = 500;
+  const _0x6 = /[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]/; // JP chars only
 
   document.addEventListener(_0x2(0), function (_0xe) {
     const _0xc = _0xe[_0x2(1)][_0x2(2)](_0x2(3));
@@ -35,6 +36,7 @@
     const _0xtRaw = _0xc[_0x2(7)](_0x2(8))?.[_0x2(9)];
     const _0xt = _0xtRaw?.[_0x2(10)]();
     if (!_0xt) return;
+    if (!_0x6.test(_0xt)) return;
 
     const _0xn = window[_0x2(11)][_0x2(12)]();
     const _0xlast = _0x4[_0xt];
