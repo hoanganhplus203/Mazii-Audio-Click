@@ -1,6 +1,6 @@
 # Mazii Audio Click (Extension Chrome)
 
-Extension nhỏ này giúp bạn bấm vào các thẻ trong trang Mazii (mazii.net) để tự phát âm tiếng Nhật tương ứng.
+Extension nhỏ này giúp bạn bấm vào các thẻ Chức năng My Notebook (mode nối từ) trong trang Mazii (mazii.net) để tự phát âm tiếng Nhật tương ứng.
 
 ## Cấu trúc thư mục
 
@@ -32,7 +32,7 @@ Extension chỉ tự chạy trên các trang:
 - `https://mazii.net/*`
 - `https://www.mazii.net/*`
 
-Khi bạn mở trang Mazii có phần hiển thị game/bài học phù hợp, chỉ cần:
+Khi bạn mở trang Mazii có phần hiển thị Chức năng My Notebook (mode nối từ), chỉ cần:
 
 1. Bấm vào thẻ có trạng thái được chọn.
 2. Nếu trong thẻ có text Nhật khớp, extension sẽ:
